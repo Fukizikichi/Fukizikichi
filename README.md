@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Yiğit 👋
 
-<!--
-**Fukizikichi/Fukizikichi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a network & cybersecurity grad from Istanbul who likes tinkering with Linux, homelab setups, hardware, automation scripts, and retro/indie games. I prefer self-hosted, open-source, and local-first tools over paid cloud subscriptions.
 
-Here are some ideas to get you started:
+#### 🛠️ Stack & Tinkering
+* **Virtualization & Containers:** Proxmox VE, Docker, LXC
+* **Linux & Networking:** Debian / Ubuntu, Nginx Proxy Manager, AdGuard Home, Tailscale
+* **Low-Level & Hardware:** BIOS modding/inspection, PC hardware maintenance & troubleshooting
+* **Scripting & Dev:** Python, Bash, Lua, Git
+* **Game Dev & Retro:** Godot, Aseprite, RomM, EmulatorJS, Ruffle
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 What I'm Working On
+* **24/7 Homelab & Self-Hosting:** Running LXC & Docker services, media/ROM libraries, reverse proxies, local DNS/mesh networking, and NAS storage.
+* **Server & Mod Automation:** Writing Python and Bash scripts to automate game server mod updates, checks, and safe restarts.
+* **Indie & Retro Projects:** Experimenting with 2D pixel-art prototypes in Godot/Aseprite and digging into retro/legacy game setups and upstream bug reports.
